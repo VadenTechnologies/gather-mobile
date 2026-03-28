@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "957110272174",
+    "project_id": "gather-1544d",
+    "storage_bucket": "gather-1544d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957110272174:android:d09d23f0616d40b4be2d3f",
+        "android_client_info": {
+          "package_name": "com.gather.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtApCntblgRCxk5YSXKDgTZdX3SPTd4KY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
